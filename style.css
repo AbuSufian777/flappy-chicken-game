@@ -1,0 +1,62 @@
+/* Flappy Chicken styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #7ec8e3 0%, #cdeffd 55%, #fef9c3 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px;
+  color: #1c2733;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 20px;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.18);
+  padding: 22px 22px 16px;
+  text-align: center;
+}
+
+.game-card h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+#gameCanvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.instructions {
+  margin-top: 14px;
+  color: #475569;
+}
+
+footer {
+  margin-top: 18px;
+  color: #334155;
+  font-weight: 600;
+}
