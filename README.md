@@ -1,5 +1,7 @@
 # 🐔 Flappy Chicken
 
+
+**▶ Live demo:** https://abusufian777.github.io/flappy-chicken-game/
 A fun Flappy Bird-style browser game — but with a chicken! Built with HTML, CSS and JavaScript using the Canvas API.
 
 ## 🎮 How to Play
